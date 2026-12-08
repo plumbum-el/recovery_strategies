@@ -1,0 +1,1 @@
+DROP INDEX IF EXISTS idx_recovery_strategies_estimated_time;
